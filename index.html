@@ -1,0 +1,47 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartTect JavaScript Fundamentals</title>
+
+  <!-- ✅ Correct CSS link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to SmartTect</h1>
+
+  <!-- Part 1: Input & Output -->
+  <section>
+    <h2>Check Age Category</h2>
+    <input type="number" id="ageInput" placeholder="Enter your age" />
+    <button onclick="checkAge()">Check</button>
+    <p id="ageResult"></p>
+  </section>
+
+  <!-- Part 2: Functions -->
+  <section>
+    <h2>Add Two Numbers</h2>
+    <input type="number" id="num1" placeholder="Number 1" />
+    <input type="number" id="num2" placeholder="Number 2" />
+    <button onclick="showTotal()">Add</button>
+    <p id="sumResult"></p>
+  </section>
+
+  <!-- Part 3: Loops -->
+  <section>
+    <h2>Fruit List</h2>
+    <button onclick="listFruits()">Show Fruits</button>
+    <ul id="fruitList"></ul>
+  </section>
+
+  <!-- Part 4: DOM Manipulation -->
+  <section>
+    <h2>Theme</h2>
+    <button onclick="toggleTheme()">Toggle Theme</button>
+  </section>
+
+  <!-- ✅ JS script -->
+  <script src="script.js"></script>
+</body>
+</html>
